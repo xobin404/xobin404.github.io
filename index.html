@@ -306,7 +306,7 @@
     .scene--terrace .scene-image,
     .scene--nocturne .scene-image,
     .scene--final .scene-image {
-      inset: 0; width: 100%; height: 100%; object-fit: cover; mask-image: none; mix-blend-mode: normal;
+      inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: none; mask-image: none; mix-blend-mode: normal;
     }
     .scene--porcelain .scene-image { object-position: 52% 55%; }
     .scene--calligraphy .scene-image { object-position: 50% 40%; opacity: .58; filter: grayscale(.38) sepia(.1) brightness(.7) contrast(1.12); }
@@ -371,7 +371,7 @@
     .scene--lantern.is-active .copy > .title { transform: translateY(0); }
     .scene--martial .copy > .title { transform: translateX(-24px); }
     .scene--martial.is-active .copy > .title { transform: translateX(0); }
-    .opening-mark { background: linear-gradient(0deg, rgba(4,10,12,.62), rgba(4,10,12,.34)); backdrop-filter: blur(1px); }
+    .opening-mark { background: linear-gradient(0deg, rgba(4,10,12,.62), rgba(4,10,12,.34)); -webkit-backdrop-filter: blur(1px); backdrop-filter: blur(1px); }
     .opening-vessel { border-color: rgba(207,224,219,.48); box-shadow: 0 0 100px rgba(84,151,166,.13), inset 0 0 75px rgba(84,151,166,.11); }
     .opening-vessel::before { border-color: rgba(207,224,219,.25); }
     .opening-vessel::after { border-color: rgba(207,224,219,.2); }
@@ -447,7 +447,7 @@
     <div id="scenes" aria-live="off">
       <section class="scene scene--opening scene--porcelain is-active" data-scene="0" data-mode="porcelain" aria-hidden="false" aria-label="第一幕，青花瓷：量子瓷芯">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Ming_Blue_%26_White_Porcelain_Bowl_%289923637366%29.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/Ming_Blue_%26_White_Porcelain_Bowl_%289923637366%29.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
         <div class="copy">
           <p class="chapter">01 / 器物 · 量子瓷芯</p>
           <h1 class="title">未来卷<span class="brush">墨落成光</span></h1>
@@ -459,7 +459,7 @@
 
       <section class="scene scene--calligraphy" data-scene="1" data-mode="calligraphy" aria-hidden="true" aria-label="第二幕，兰亭序：神经笔迹">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/LantingXu.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/LantingXu.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--right copy--low copy--compact">
           <p class="chapter">02 / 笔迹 · 神经接口</p>
           <h2 class="title">兰亭序<span class="brush">一念成波</span></h2>
@@ -471,7 +471,7 @@
 
       <section class="scene scene--lantern" data-scene="2" data-mode="entangle" aria-hidden="true" aria-label="第三幕，千里之外：量子纠缠通信">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Chinese_lantern_in_Dunedin_Chinese_Garden_at_night.jpg?width=1400" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/Chinese_lantern_in_Dunedin_Chinese_Garden_at_night.jpg?width=1400" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--compact">
           <p class="chapter">03 / 星河 · 同步回响</p>
           <h2 class="title">千里之外<span class="brush">同一瞬</span></h2>
@@ -483,7 +483,7 @@
 
       <section class="scene scene--herb" data-scene="3" data-mode="botanical" aria-hidden="true" aria-label="第四幕，本草纲目：AI制药">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Chinese_Materia_Medica_illustration%2C_Ming%3B_Alpinia_japonica_Wellcome_L0039307.jpg?width=1400" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/Chinese_Materia_Medica_illustration%2C_Ming%3B_Alpinia_japonica_Wellcome_L0039307.jpg?width=1400" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--compact">
           <p class="chapter">04 / 草木 · 分子谱系</p>
           <h2 class="title">本草纲目<span class="brush">草木有序</span></h2>
@@ -495,7 +495,7 @@
 
       <section class="scene scene--martial" data-scene="4" data-mode="skeleton" aria-hidden="true" aria-label="第五幕，霍元甲：外骨骼武学">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Shaolin_Kung_Fu.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/Shaolin_Kung_Fu.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--right copy--low copy--compact">
           <p class="chapter">05 / 身法 · 动力外骨骼</p>
           <h2 class="title">霍元甲<span class="brush">气劲为骨</span></h2>
@@ -507,7 +507,7 @@
 
       <section class="scene scene--terrace" data-scene="5" data-mode="terrace" aria-hidden="true" aria-label="第六幕，稻香：垂直生态AI">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Longji_Rice_Terraces_002.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/Longji_Rice_Terraces_002.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--compact">
           <p class="chapter">06 / 田野 · 垂直生态</p>
           <h2 class="title">稻香<span class="brush">向上生长</span></h2>
@@ -519,7 +519,7 @@
 
       <section class="scene scene--nocturne" data-scene="6" data-mode="nocturne" aria-hidden="true" aria-label="第七幕，夜曲：低光计算">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/PianoKeyboard4.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/PianoKeyboard4.jpg?width=1600" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--right copy--compact">
           <p class="chapter">07 / 夜色 · 低照运算</p>
           <h2 class="title">夜曲<span class="brush">静中有算</span></h2>
@@ -531,7 +531,7 @@
 
       <section class="scene scene--final" data-scene="7" data-mode="constellation" aria-hidden="true" aria-label="第八幕，最伟大的作品：生成式全息星图">
         <div class="scene-art"><div class="scene-rim"></div><div class="ink-orb"></div></div>
-        <img class="scene-image" data-src="https://commons.wikimedia.org/wiki/Special:Redirect/file/GLIMPSE-MIPSGAL_Milky_Way_15.jpg?width=1800" alt="" decoding="async" aria-hidden="true">
+        <img class="scene-image" data-src="images/GLIMPSE-MIPSGAL_Milky_Way_15.jpg?width=1800" alt="" decoding="async" aria-hidden="true">
         <div class="copy copy--final">
           <p class="chapter">08 / 汇流 · 生成式全息星图</p>
           <h2 class="title">最伟大的作品<span class="brush">仍在生成</span></h2>
